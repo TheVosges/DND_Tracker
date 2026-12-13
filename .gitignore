@@ -1,0 +1,7 @@
+.tools/
+frontend/node_modules/
+server/static/dist/
+dist/
+data.json
+data.json.tmp
+*.exe
